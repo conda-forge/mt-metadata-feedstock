@@ -1,5 +1,5 @@
 {% set name = "mt-metadata" %}
-{% set version = "1.0.10" %}
+{% set version = "1.0.18" %}
 {% set python_min = "3.10" %}
 
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mt_metadata-{{ version }}.tar.gz
-  sha256: eb3ecb5c8a6f1d824e47f210068d240b7eab79fc58a4bb41efe7a4af5c2f76e6
+  sha256: aa304254ee2a7315bcc7909278ddf7277899b270639e99ebc5f5baf3934d58b2
 
 build:
   number: 0
